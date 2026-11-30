@@ -30,8 +30,9 @@ Thumbs.db
 MARKET.md
 TECHNICAL.md
 
-# beads: local interaction log, never shared (.beads/issues.jsonl is the tracked backup)
+# beads: local interaction log and local exports, never shared
 .beads/interactions.jsonl
+.beads/issues.jsonl
 
 # Beads / Dolt files (added by bd init)
 .dolt/
