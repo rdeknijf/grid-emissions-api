@@ -4,7 +4,7 @@ This repository is the Grid Intensity API. It serves hourly electricity grid emi
 
 ## Issue tracking
 
-The backlog is beads in this repository: `.beads/`, id prefix `grid`, synced with GitHub issues in `rdeknijf/grid-emissions-api`. The tracked `.beads/issues.jsonl` is the backup, and a pre-commit hook (`scripts/bd-export-hook.sh`) keeps it current on every commit. On a fresh clone, restore the working data with `bd bootstrap --yes`.
+The backlog is beads in this repository: `.beads/`, id prefix `grid`, synced with GitHub issues in `rdeknijf/grid-emissions-api`. The working data lives on the erebor Dolt server (`.beads/metadata.json`), so `bd` works on a fresh clone without a restore step. Commits from 2026-11-30 on carry no copy of the issues (`.beads/issues.jsonl` is ignored): the server's nightly Dolt backup to Google Cloud Storage is the backup, and its setup and restore are in rdeknijf/square `clusters/erebor/README.md`, section "Beads Dolt server".
 
 Pull at the start of a session:
 
